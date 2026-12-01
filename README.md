@@ -1,126 +1,113 @@
-\# Secure Network Architecture with pfSense
+# Secure Network Architecture with pfSense
 
+## Project Overview
 
+This project focused on the design, implementation, and security validation of a segmented network infrastructure using **pfSense** as the central firewall and network security gateway.
 
-\## Project Overview
+Developed in a virtualized laboratory environment, the architecture is divided into three security zones: **LAN, WAN, and DMZ**.
 
+The main objective was to implement and test network segmentation, firewall policies, secure remote administration, VPN connectivity, intrusion detection, and protection mechanisms against common network attacks.
 
+The project also involved performing controlled security assessments to evaluate the effectiveness of the implemented configurations.
 
-This academic project focuses on designing and implementing a secure network architecture using \*\*pfSense\*\* as a firewall and network security platform.
+## Academic Context
 
+- **Institution:** Université Alioune Diop de Bambey (UADB)
+- **Faculty:** UFR SATIC
+- **Department:** Information and Communication Technologies
+- **Program:** Licence 3 – Systems, Networks and Telecommunications
+- **Academic Year:** 2023–2024
+- **Project Type:** Academic Team Project
+- **Team Members:** Mouhamadou Lamine COLY, Bocar NIASSE, Edouard MENDY
+- **Supervisor:** Dr. Diouf
 
+## Network Architecture
 
-The architecture is built in a virtualized laboratory environment and uses three main network segments: LAN, WAN, and DMZ. It aims to demonstrate network segmentation, traffic filtering, secure remote access, intrusion detection, and protection against common network attacks.
+The virtualized network infrastructure consists of three distinct security zones:
 
+| Network Zone | Purpose |
+|---|---|
+| **LAN** | Internal network for authorized users and devices. |
+| **WAN** | External network simulating Internet connectivity and potential security threats. |
+| **DMZ** | Isolated network hosting services accessible under controlled conditions, including FTP and HTTP/HTTPS. |
 
+**pfSense** acts as the central security gateway, controlling communication between network segments through routing, firewall rules, and traffic filtering policies.
 
-\## Academic Context
+## Implemented Technologies and Security Features
 
+### 1. Firewall and Network Segmentation
+- Deployment and configuration of pfSense.
+- LAN, WAN, and DMZ interface configuration.
+- Routing and inter-network communication management.
+- Firewall rules and traffic filtering between security zones.
 
+### 2. Secure Web Services
+- Apache web server deployment.
+- HTTPS configuration for encrypted web communication.
+- Secure service exposure within the DMZ.
 
-\- \*\*Institution:\*\* Université Alioune Diop de Bambey (UADB)
+### 3. Secure Remote Access
+- OpenVPN configuration for encrypted remote connectivity.
+- OpenSSH deployment for secure remote administration.
+- SSH key-based authentication.
 
-\- \*\*Faculty:\*\* UFR SATIC
+### 4. Intrusion Detection and Traffic Filtering
+- Snort IDS deployment for intrusion detection and alert monitoring.
+- Squid Proxy configuration for web traffic filtering and access restrictions.
 
-\- \*\*Department:\*\* Information and Communication Technologies
+### 5. Network Monitoring and Security Analysis
+- Wireshark for packet capture and network traffic inspection.
+- Kali Linux for controlled security assessments in the virtual laboratory.
 
-\- \*\*Program:\*\* Licence 3 – Systems, Networks and Telecommunications
+## Security Assessment and Testing
 
-\- \*\*Academic Year:\*\* 2023–2024
+A series of controlled security tests was performed to evaluate the network architecture and its defensive mechanisms.
 
-\- \*\*Project Type:\*\* Academic team project
+The tests included:
 
-\- \*\*Team Members:\*\* Mouhamadou Lamine COLY, Bocar NIASSE, Edouard MENDY
+- **Network reconnaissance:** Port scanning and service discovery.
+- **Denial-of-Service simulation:** SYN flood testing in the isolated laboratory.
+- **ARP spoofing:** Evaluation of local network security and potential man-in-the-middle scenarios.
+- **Web application security:** SQL injection and Cross-Site Scripting (XSS) testing.
+- **Firewall validation:** Verification of filtering rules and access restrictions.
+- **Intrusion detection:** Observation and analysis of Snort alerts.
+- **Secure access verification:** VPN connectivity and SSH key-based authentication tests.
 
-\- \*\*Supervisor:\*\* Dr. Diouf
+These exercises helped assess network exposure, validate security controls, and understand the behavior of different attack and detection mechanisms.
 
+## Technologies and Tools
 
+| Category | Technologies |
+|---|---|
+| Firewall and Routing | pfSense |
+| Network Segmentation | LAN, WAN, DMZ |
+| Web Services | Apache, HTTPS |
+| VPN | OpenVPN |
+| Remote Administration | OpenSSH, SSH keys |
+| Intrusion Detection | Snort IDS |
+| Web Proxy | Squid |
+| Network Analysis | Wireshark |
+| Security Testing | Kali Linux, Nmap, hping3 |
+| Web Security Testing | SQL Injection, XSS |
 
-\## Network Architecture
+## Key Learning Outcomes
 
+This project provided practical experience in:
 
+- Designing and implementing segmented network architectures.
+- Configuring firewall policies and access control rules.
+- Deploying secure remote access solutions using VPN and SSH.
+- Implementing intrusion detection and web traffic filtering.
+- Analyzing network traffic and identifying suspicious activities.
+- Performing controlled penetration testing and evaluating defensive mechanisms.
+- Understanding the relationship between network attacks and security controls.
 
-The laboratory architecture consists of three network zones:
+## Project Report
 
+The complete academic report, written in French, is available in this repository:
 
+**[Security-Network-Project-Report.pdf](Security-Network-Project-Report.pdf)**
 
-\- \*\*LAN:\*\* Internal network for authorized users.
+## Disclaimer
 
-\- \*\*WAN:\*\* External network used to simulate outside access and security threats.
-
-\- \*\*DMZ:\*\* Isolated network hosting services such as FTP and HTTP/HTTPS.
-
-
-
-pfSense manages traffic between these zones through routing and firewall rules.
-
-
-
-\## Implemented Technologies and Features
-
-
-
-\- \*\*pfSense:\*\* Firewall configuration, routing, and traffic filtering.
-
-\- \*\*Network segmentation:\*\* LAN, WAN, and DMZ.
-
-\- \*\*Apache and HTTPS:\*\* Secure web server configuration.
-
-\- \*\*OpenVPN:\*\* Secure remote access through a VPN tunnel.
-
-\- \*\*OpenSSH:\*\* Secure remote administration using SSH keys.
-
-\- \*\*Snort IDS:\*\* Intrusion detection and alert monitoring.
-
-\- \*\*Squid Proxy:\*\* Web traffic filtering and access restrictions.
-
-\- \*\*Wireshark:\*\* Network traffic analysis.
-
-\- \*\*Kali Linux:\*\* Security testing in an isolated laboratory environment.
-
-
-
-\## Security Testing
-
-
-
-Several controlled tests were performed in the virtual laboratory to evaluate the network's security, including:
-
-
-
-\- Port scanning and network reconnaissance.
-
-\- SYN flood and other simulated denial-of-service attacks.
-
-\- ARP spoofing and man-in-the-middle testing.
-
-\- Web application security tests, including SQL injection and XSS.
-
-\- Firewall rule validation and intrusion detection monitoring.
-
-\- VPN traffic analysis and secure SSH access verification.
-
-
-
-All security tests were conducted in a controlled academic environment.
-
-
-
-\## Project Report
-
-
-
-The complete academic report is available in French:
-
-
-
-\*\*`Security-Network-Project-Report.pdf`\*\*
-
-
-
-\## Disclaimer
-
-
-
-This project was developed for educational purposes only. Security testing was performed in a controlled virtual environment and was not intended to target real-world systems.
-
+This project was conducted for academic and educational purposes only. All security assessments and attack simulations were performed within a controlled, isolated virtual laboratory. No real-world systems or networks were targeted.
